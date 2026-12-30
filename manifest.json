@@ -1,8 +1,8 @@
 {
   "name": "Mert Saraç",
   "short_name": "Mert Sarac",
-  "theme_color": "#00606b",
-  "background_color": "#00606b",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
   "display": "standalone",
   "scope": "./",
   "start_url": "./",
