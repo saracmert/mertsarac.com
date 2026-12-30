@@ -1,8 +1,8 @@
 {
-  "name": "Mert Sarac",
+  "name": "Mert Saraç",
   "short_name": "Mert Sarac",
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#00606b",
+  "background_color": "#00606b",
   "display": "standalone",
   "scope": "./",
   "start_url": "./",
@@ -45,7 +45,7 @@
     },
     {
       "src": "assets/icons/icon-384x384.png",
-      "sizes": "284x284",
+      "sizes": "384x384",
       "type": "image/png",
       "purpose": "maskable"
     },
